@@ -1,4 +1,10 @@
-### [Enllaços d'Interès]
+## [Enllaços d'Interès]
+
+<h3> Web Odoo </h3>
+
+http://172.24.127.2:8069/
+
+<hr>
 
 <br></br>
 [Valoració Hores](https://drive.google.com/drive/folders/1ADptgw9bcHkfdCrXIRb1iMoZI9-QPYWa?usp=sharing)
