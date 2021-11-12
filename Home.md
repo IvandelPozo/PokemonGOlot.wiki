@@ -25,5 +25,5 @@
 <hr>
 
 <br></br>
-[Android Stuido](https://drive.google.com/drive/folders/1nQv_GSKvDrCWDROiUfpPbVnVGsXAPoOf?usp=sharing)
+[Android Studio](https://drive.google.com/drive/folders/1nQv_GSKvDrCWDROiUfpPbVnVGsXAPoOf?usp=sharing)
 <hr>
